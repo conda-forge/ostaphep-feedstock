@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: OstapHEP
-  version: "3.8.6.32"
+  version: "3.8.6.34"
 
 package:
   name: ${{ name|lower }}
@@ -10,11 +10,11 @@ package:
 
 source:
   url: https://github.com/OstapHEP/ostap/archive/v${{ version }}.tar.gz
-  sha256: 0897c228350db6a41446fd79034d98b65de8518f974eea4d1bca474a1f9724c1
+  sha256: f21cf61dcdb0bb7b6db55519f4b3da07db2f855cd3241940ea1dd95754c6b3ef
   target_directory: ostap
 
 build:
-  number: 2
+  number: 0
   skip:
     - win
 
@@ -33,8 +33,8 @@ requirements:
     - gsl
     - blis
     - libblas
-    - libcblas 
-    - liblapack 
+    - libcblas
+    - liblapack
     - libopenblas
     - cffi
     - pip
@@ -48,8 +48,8 @@ requirements:
     - gsl
     - blis
     - libblas
-    - libcblas 
-    - liblapack 
+    - libcblas
+    - liblapack
     - libopenblas
     - scipy
     - numpy
