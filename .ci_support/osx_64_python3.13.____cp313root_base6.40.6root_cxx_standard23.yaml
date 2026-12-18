@@ -33,9 +33,9 @@ pin_run_as_build:
 python:
 - 3.13.* *_cp313
 root_base:
-- 6.40.4
+- 6.40.6
 root_cxx_standard:
-- '20'
+- '23'
 target_platform:
 - osx-64
 zip_keys:
