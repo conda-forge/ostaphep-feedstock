@@ -33,9 +33,9 @@ pin_run_as_build:
 python:
 - 3.12.* *_cpython
 root_base:
-- 6.36.14
+- 6.40.6
 root_cxx_standard:
-- '20'
+- '23'
 target_platform:
 - linux-64
 zip_keys:
